@@ -23,13 +23,13 @@
     "@upstash/redis": "^1.39.0",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
-    "axios": "^1.20.0",
+    "axios": "^1.23.0",
     "esbuild": "^0.28.2",
     "geist": "^1.8.1",
     "gray-matter": "^4.0.3",
     "mdx-bundler": "^10.1.1",
     "motion": "^14.3.0",
-    "next": "^16.4.2",
+    "next": "^16.5.3",
     "next-mdx-remote": "^6.0.0",
     "qss": "^3.0.0",
     "react": "^19.3.1",
@@ -46,14 +46,14 @@
     "uuid": "latest",
     "js-yaml": "^4.3.2",
     "sharp": "^0.35.5",
-    "toml": "^4.1.2",
-    "follow-redirects": "^1.16.1"
+    "toml": "^5.0.1",
+    "follow-redirects": "^1.16.3"
   },
   "devDependencies": {
-    "@next/bundle-analyzer": "^16.4.2",
-    "critters": "^0.0.25",
+    "@next/bundle-analyzer": "^16.5.3",
+    "critters": "npm:beasties@^0.5.7",
     "cross-env": "^10.1.0",
-    "patch-package": "^6.0.7"
+    "patch-package": "^8.0.1"
   },
   "browserslist": [
     "chrome >= 100",
